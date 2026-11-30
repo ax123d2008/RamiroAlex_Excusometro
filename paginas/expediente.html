@@ -1,87 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../a.css">
     <title>Expediente</title>
+    <link rel="shortcut icon" href="../iconos/thumbs-up-solid-full.svg" type="image/x-icon">
 </head>
 
 <body>
-    <section class="expediente">
-        <h1>Manolito tuvo un expediente el dia 12/03/2026</h1>
-        <h2>El expediente sera aumentado en caso de ser necesario</h2>
-        <h3>Detalles del expediente</h3>
-        <p>Información adicional sobre el expediente...</p>
-    </section>
-    <section id="ejemplo-github">
-        <p>ejemplo de repositorio de github:
-        </p>
-        <img src="../github.png" alt="ejemplo de repositorio de github">
-        <figcaption>en este ejemplo se ha puesto este propio repositorio de github.</figcaption>
-    </section>
-    <h3 id="cosas-titulo">Cosas que se pueden hacer en github:</h3>
-    <section id="cosas">
+    <header>
+        <h1 id="title">Expediente de Manolito</h1>
+        <p>Archivo confidencial del Excusometro</p>
+    </header>
 
-        <div class="commit">
-            <p>Realizar commits para guardar cambios en el repositorio.</p>
-        </div>
-        <div class="pull-request">
-            <p>Crear pull requests para proponer cambios en el código.</p>
-        </div>
-        <div class="breanch">
-            <p>Crear ramas para desarrollar nuevas características de forma aislada.</p>
-        </div>
-    </section>
-    <section id="registro">
-        <h2>Registro de excusas</h2>
-        <p>Ingrese su excusa en el cuadro de texto y presione el boton "Analizar excusa".</p>
-        <form action="">
-            <div class="campo">
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" type="text" required minlength="2" maxlength="50">
+    <nav>
+        <ul id="nav-list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../index.html#casos">Casos</a></li>
+            <li><a href="../index.html#registro">Registrar excusa</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="expediente">
+            <h2>Manolito tuvo un expediente el dia 12/03/2026</h2>
+            <h3>Detalles del expediente</h3>
+            <p>Excusa presentada: "GitHub estaba raro".</p>
+            <p>El expediente sera aumentado en caso de ser necesario.</p>
+        </section>
+
+        <section id="ejemplo-github">
+            <h2>Evidencia: repositorio de GitHub</h2>
+            <figure class="foto-caso">
+                <img src="../github.png" alt="ejemplo de repositorio de github">
+                <figcaption>En este ejemplo se ha puesto este propio repositorio de github.</figcaption>
+            </figure>
+            <p>Segun Manolito, GitHub estaba raro.</p>
+            <p>Segun el repositorio, Manolito no hizo ningun push.</p>
+        </section>
+
+        <h2 id="cosas-titulo">Cosas que Manolito podia haber hecho en GitHub:</h2>
+        <section id="cosas">
+            <div class="commit">
+                <p>Realizar commits para guardar cambios en el repositorio.</p>
             </div>
-            <div class="campo">
-                <label for="email">Email:</label>
-                <input type="email" id="email" required>
+            <div class="pull-request">
+                <p>Crear pull requests para proponer cambios en el código.</p>
             </div>
-            <div class="campo">
-                <label for="fecha">Fecha del incidente:</label>
-                <input type="date" id="fecha" name="fecha" required>
+            <div class="breanch">
+                <p>Crear ramas para desarrollar nuevas características de forma aislada.</p>
             </div>
-            <div class="campo">
-                <label for="drama">Nivel de dramatismo:</label>
-                <select id="drama" name="drama" required>
-                    <option value="">Seleccione una opción</option>
-                    <option value="bajo">Bajo</option>
-                    <option value="medio">Medio</option>
-                    <option value="alto">Alto</option>
-                </select>
-                <fieldset class="campo">
-                    <legend>Categoria principal:</legend>
-                    <label for="salud">
-                        <input type="radio" name="categoria" value="salud" required> Salud
-                    </label>
-                    <label for="academico">
-                        <input type="radio" name="categoria" value="academico"> Academico
-                    </label>
-                </fieldset>
-                <div class="campo campo-check">
-                    <label for="">
-                        <input type="checkbox" name="confirmacion" required> Confirmo que la información proporcionada
-                        es verídica.
-                    </label>
-                </div>
-                <div class="campo">
-                    <label for="excusa">Declaracion completa:</label>
-                    <textarea id="excusa" rows="6" minlength="10" maxlength="200" required></textarea>
-                </div>
-            </div>
-            <button type="submit">Enviar</button>
-            <input type="button" value="Enviar">
-        </form>
-    </section>
+        </section>
+
+        <section>
+            <h2>Veredicto</h2>
+            <p>Nivel de credibilidad: bajisimo.</p>
+            <figure class="sello-final">
+                <img src="../sello.png" alt="sello oficial del Excusometro">
+                <figcaption>Sello oficial: caso archivado.</figcaption>
+            </figure>
+            <p><a href="../index.html#casos">Volver a los casos</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Excusometro. Todos los derechos reservados.</p>
+    </footer>
 </body>
 
 </html>

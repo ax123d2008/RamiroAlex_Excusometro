@@ -1,23 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Isometra&display=swap');
+
+
 body {
     background-color: black;
     margin: 0;
-    font-family: Arial, sans-serif;
+    padding-bottom: 3.5em;
+    font-family: Arial;
 }
 h1 {
     color: green;
     font-family: 'Isometra';
-
 }
 p {
     color: white;
-    line-height: 0.5;
-}   
+    line-height: 1.5;
+}
 h2 {
     color: green;
 }
 header {
-    padding: 20px;
+    padding: 1.5em;
     text-align: center;
     position: relative;
 }
@@ -26,14 +28,14 @@ header p {
     font-weight: bold;
 }
 main {
-    padding: 30px;
+    padding: 2em;
     background-color: #3d3737;
 }
 main section {
     background-color: #ffffff;
     border-radius: 10px;
-    padding: 10px;
-    margin-bottom: 20px;
+    padding: 1em;
+    margin-bottom: 1.5em;
 }
 main section p {
     color: black;
@@ -41,10 +43,9 @@ main section p {
 #title {
     font-size: 3em;
 }
-footer {
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+img {
+    max-width: 100%;
+    height: auto;
 }
 ul p {
     background-color: #02fd02;
@@ -53,28 +54,64 @@ ul p {
 ul h3 {
     background-color: #fd020298;
 }
-#nav-list {
-    background-color: #00f7ff;
-    border-radius: 10px;
-}
 section h3 {
     color: #02fd02;
 }
-section img {
-    width: 50em;
+
+#nav-list {
+    background-color: #00f7ff;
+    border-radius: 10px;
+    margin: 1em;
+    padding: 1em;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 1em;
 }
-#ejemplo-github {
-    background-color: #3a3a3a;
-    padding: 10px;
+#nav-list a {
+    color: black;
+    font-weight: bold;
 }
-.expediente {
-    background-color: #a6ae03;
-    padding: 10px;
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    border-top: 2px solid green;
+    text-align: center;
 }
-.expediente h1{
-    font-size: 3em;
-    font-family: 'Isometra';
+footer p {
+    margin: 0;
+    padding: 0.5em;
+    line-height: 1.2;
 }
+
+.sello-classificado {
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    background-color: red;
+    font-weight: bold;
+    color: white;
+    padding: 0.5em 1em;
+    border: 0;
+    border-radius: 5px;
+}
+.sello-classificado p {
+    margin: 0;
+    line-height: 1;
+}
+#sello {
+    position: absolute;
+    top: 1em;
+    left: 0.5em;
+    width: 4em;
+    border-radius: 50%;
+}
+
 .estado {
     display: flex;
     background-color: #ff0000;
@@ -90,55 +127,152 @@ section img {
     color: rgb(208, 255, 0);
     padding: 0.5rem;
 }
-#cosas{
+#cosas {
     display: flex;
 }
 #cosas-titulo {
     color: #02fd02;
 }
-.commit{
+#cosas p {
+    color: white;
+}
+.commit {
     flex: 1;
     background-color: #ff0000;
     text-align: center;
-}
-.commit p {
-    line-height: 1.6;
 }
 .pull-request {
     flex: 1;
     background-color: #00ff00;
     text-align: center;
 }
-.pull-request p {
-    line-height: 1.6;
-}
 .breanch {
     flex: 1;
     background-color: #0000ff;
     text-align: center;
 }
-.breanch p {
-    line-height: 1.6;
+
+.fichas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
 }
-.sello-classificado {
-    position: absolute;
-    top: 1em;
-    right: 1em;
-    background-color: red;
-    font-weight: bold;
+.ficha {
+    background-color: #3a3a3a;;
+    border-radius: 10px;
+    padding: 1em;
+}
+.ficha h3 {
+    margin-top: 0;
+}
+.ficha p {
     color: white;
-    padding: 0.5em 1em;
-    border: 0;
-    border-radius: 5px;
 }
-#sello {
-    position: absolute;
-    top: 1em;
-    left: 0.5em;
-    width: 4em;
+.ficha a {
+    color: #00f7ff;
+    font-weight: bold;
+}
+
+.expediente {
+    background-color: #a6ae03;
+    padding: 10px;
+}
+.expediente h2 {
+    font-size: 2em;
+    font-family: 'Isometra';
+    color: black;
+}
+.expediente h3 {
+    color: black;
+}
+#ejemplo-github h2,
+#registro h2 {
+    color: #02fd02;
+}
+#ejemplo-github {
+    background-color: #3a3a3a;
+    padding: 10px;
+    overflow: auto;
+}
+#ejemplo-github p, #ejemplo-github figcaption {
+    color: white;
+}
+.foto-caso {
+    float: left;
+    width: 40%;
+    margin: 1em 1em;
+}
+.foto-caso figcaption {
+    padding: 0.5em;
+    font-size: 1em;
+}
+.sello-final {
+    margin: 1em 0;
+}
+.sello-final img {
+    width: 6em;
     border-radius: 50%;
+}
+
+#registro {
+    background-color: #3a3a3a;
+}
+#registro p {
+    color: white;
 }
 .campo {
     color: white;
     font-family: 'Isometra';
+    margin-bottom: 1em;
+}
+input[type="text"], input[type="email"], input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.5em;
+    border: 2px solid #02fd02;
+}
+fieldset.campo {
+    border: 2px solid #02fd02;
+}
+button {
+    background-color: #f6ff00;
+    padding: 1em;
+    border-radius: 10em;
+}
+
+
+@media (max-width: 48rem) {
+    body {
+        padding-bottom: 5em;
+    }
+    h1,
+    #title {
+        font-size: 2em;
+    }
+    main {
+        padding: 1em;
+    }
+    #nav-list {
+        flex-direction: column;
+        text-align: center;
+    }
+    .estado {
+        flex-direction: column;
+    }
+    #cosas {
+        flex-direction: column;
+    }
+    #sello {
+        position: static;
+        display: block;
+    }
+    .sello-classificado {
+        position: static;
+        display: inline-block;
+    }
+    .foto-caso {
+        width: 100%;
+        margin-right: 0;
+    }
 }

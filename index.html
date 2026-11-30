@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -16,44 +16,110 @@
         <p>Excusas que necesitan supervision profesional</p>
         <img id="sello" src="sello.png" alt="icono de la empresa">
         <div class="sello-classificado">
-            <p>Classificado</p>
+            <p>Clasificado</p>
         </div>
     </header>
 
     <nav>
         <ul id="nav-list">
             <li><a href="index.html">Inicio</a></li>
-            <li><a target="_blank" href="./paginas/expediente.html">Lista de expedientes</a></li>
-            <li><a href="https://github.com/ax123d2008/RamiroAlex_Excusometro">Codigo fuente de la pagina</a></li>
+            <li><a href="#casos">Casos</a></li>
+            <li><a href="#registro">Registrar excusa</a></li>
+            <li><a href="paginas/expediente.html">Expediente</a></li>
+            <li><a target="_blank" href="https://github.com/ax123d2008/RamiroAlex_Excusometro">Codigo fuente de la pagina</a></li>
         </ul>
-
-        <main>
-            <section>
-                <h2>Detector de excusas</h2>
-                <p>Sistema experimental para analizar excusas academicas</p>
-            </section>
-            <article class="instrucciones-excusas">
-                <section>
-                    <h2>Instrucciones</h2>
-                    <p>Ingrese su excusa en el cuadro de texto y presione el boton "Analizar excusa".</p>
-                    <ul>
-                        <li>
-                            <h3>Ejemplo de excusa:</h3>
-                            <p>Mi perro se comió mi tarea y no pude entregarla a tiempo.</p>
-                        </li>
-                    </ul>
-                </section>
-            </article>
-            <section class="estado">
-                <span class="etiqueta">Estado</span>
-                <span class="sistema">Sistema operativo:</span>
-                <div class="sistemas"><span class="sistema-actual">Windows server 2022</span></div>
-            </section>
-        </main>
-        <footer>
-            <p>© 2026 Excusometro. Todos los derechos reservados.</p>
-        </footer>
     </nav>
+
+    <main>
+        <section>
+            <h2>Detector de excusas</h2>
+            <p>Sistema experimental para analizar excusas academicas</p>
+        </section>
+
+        <section id="instrucciones">
+            <h2>Instrucciones</h2>
+            <p>Lee los casos, abre el expediente y registra tu excusa en el formulario.</p>
+            <ul>
+                <li>
+                    <h3>Ejemplo de excusa:</h3>
+                    <p>Mi perro se comió mi tarea y no pude entregarla a tiempo.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="casos">
+            <h2>Casos registrados</h2>
+            <div class="fichas">
+                <article class="ficha">
+                    <h3>Mi perro se comió mi tarea</h3>
+                    <p>El clasico de los clasicos. Nadie ha visto nunca al perro.</p>
+                </article>
+                <article class="ficha">
+                    <h3>Se me ha borrado solo</h3>
+                    <p>El ordenador tiene vida propia segun el sospechoso.</p>
+                </article>
+                <article class="ficha">
+                    <h3>GitHub estaba raro</h3>
+                    <p>Diagnostico tecnico muy usado cuando se olvida hacer el push.</p>
+                    <a href="paginas/expediente.html">Abrir expediente</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="registro">
+            <h2>Registro de excusas</h2>
+            <p>Rellena el formulario para registrar tu excusa.</p>
+            <form action="paginas/confirmacion.html" method="get">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="50">
+                </div>
+                <div class="campo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="campo">
+                    <label for="drama">Nivel de dramatismo:</label>
+                    <select id="drama" name="drama" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="bajo">Bajo</option>
+                        <option value="medio">Medio</option>
+                        <option value="alto">Alto</option>
+                    </select>
+                </div>
+                <fieldset class="campo">
+                    <legend>Categoria principal:</legend>
+                    <input type="radio" id="salud" name="categoria" value="salud" required>
+                    <label for="salud">Salud</label>
+                    <input type="radio" id="academico" name="categoria" value="academico">
+                    <label for="academico">Academico</label>
+                </fieldset>
+                <div class="campo">
+                    <input type="checkbox" id="confirmacion" name="confirmacion" required>
+                    <label for="confirmacion">Confirmo que la información proporcionada es verídica.</label>
+                </div>
+                <div class="campo">
+                    <label for="excusa">Declaracion completa:</label>
+                    <textarea id="excusa" name="excusa" rows="6" minlength="10" maxlength="200" required></textarea>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section class="estado">
+            <span class="etiqueta">Estado</span>
+            <span class="sistema">Sistema operativo:</span>
+            <div class="sistemas"><span class="sistema-actual">Windows server 2022</span></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Excusometro. Todos los derechos reservados.</p>
+    </footer>
 </body>
 
 </html>
